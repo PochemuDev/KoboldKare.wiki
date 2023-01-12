@@ -30,7 +30,8 @@ List so far:
 * BrainSwapper
 * InflateMachine
 * KoboldDispenser
-*JumpPad
+* JumpPad
+ 
 
 Legend: 
 ~~CrossedOut~~ – _modeled and textured_
