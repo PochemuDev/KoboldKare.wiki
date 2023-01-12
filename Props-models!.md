@@ -25,6 +25,12 @@ List so far:
 * SimpleSink
 * WinePress
 * DragonMailBox
+* SimpleOven
+* Fridge
+* BrainSwapper
+* InflateMachine
+* KoboldDispenser
+*JumpPad
 
 Legend: 
 ~~CrossedOut~~ – _modeled and textured_
