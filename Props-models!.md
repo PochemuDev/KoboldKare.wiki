@@ -15,7 +15,7 @@ List so far:
 * ~~FarmFence~~
 * Grinder
 * ~~HalfTableRound~~
-* HexaDoor
+* ~~HexaDoor~~
 * ~~KitchenTableRound~~
 * ~~KitchenTableRound2~~
 * ~~Mail~~
