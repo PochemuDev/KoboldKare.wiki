@@ -14,7 +14,7 @@ List so far:
 * ~~EggBox~~
 * ~~FarmFence~~
 * Grinder
-* HalfTableRound
+* ~~HalfTableRound~~
 * HexaDoor
 * ~~KitchenTableRound~~
 * ~~KitchenTableRound2~~
@@ -23,7 +23,7 @@ List so far:
 * OviSpot
 * SimpleCabinet
 * SimpleSink
-* WinePress
+* ~~WinePress~~
 * DragonMailBox
 * SimpleOven
 * Fridge
