@@ -24,7 +24,7 @@ List so far:
 * SimpleCabinet
 * SimpleSink
 * ~~WinePress~~
-* DragonMailBox
+* ~~DragonMailBox~~
 * SimpleOven
 * Fridge
 * BrainSwapper
