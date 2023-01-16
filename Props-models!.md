@@ -8,7 +8,7 @@ List so far:
 * ~~Blender~~
 * BreedingMount
 * ~~Chair~~
-* Couch
+* ~~Couch~~
 * ~~CoverCap~~
 * Crank(part of Grinder)
 * ~~EggBox~~
