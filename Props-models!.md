@@ -4,7 +4,7 @@ List so far:
 
 * ~~ATM~~
 * ~~Barrel~~
-* Bed
+* ~~Bed~~
 * ~~Blender~~
 * BreedingMount
 * ~~Chair~~
