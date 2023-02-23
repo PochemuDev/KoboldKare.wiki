@@ -2,35 +2,35 @@ PBR remastered models for KoboldKare!
 
 List so far:
 
-* ~~ATM~~
-* ~~Barrel~~
-* ~~Bed~~
-* ~~Blender~~
+* ~~ATM~~ CR
+* ~~Barrel~~ CR
+* ~~Bed~~ CR
+* ~~Blender~~ CR
 * BreedingMount
-* ~~Chair~~
-* ~~Couch~~
-* ~~CoverCap~~
+* ~~Chair~~ CR
+* ~~Couch~~ CR
+* ~~CoverCap~~ CR
 * Crank(part of Grinder)
-* ~~EggBox~~
-* ~~FarmFence~~
+* ~~EggBox~~ CR
+* ~~FarmFence~~ CR
 * Grinder
-* ~~HalfTableRound~~
-* ~~HexaDoor~~
-* ~~KitchenTableRound~~
-* ~~KitchenTableRound2~~
-* ~~Mail~~
-* ~~MilkingTable~~
+* ~~HalfTableRound~~ CR
+* ~~HexaDoor~~ CR
+* ~~KitchenTableRound~~ CR
+* ~~KitchenTableRound2~~ CR
+* ~~Mail~~ CR
+* ~~MilkingTable~~ CR
 * OviSpot
 * SimpleCabinet
 * SimpleSink
-* ~~WinePress~~
-* ~~DragonMailBox~~
+* ~~WinePress~~ CR
+* ~~DragonMailBox~~ CR
 * SimpleOven
 * Fridge
 * BrainSwapper
 * InflateMachine
 * KoboldDispenser
-* JumpPad
+* ~~JumpPad~~
  
 
 Legend: 
