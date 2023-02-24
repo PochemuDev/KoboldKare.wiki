@@ -28,7 +28,7 @@ List so far:
 * SimpleOven
 * Fridge
 * BrainSwapper
-??* InflateMachine ?? _not sure it needs remastering_
+* InflateMachine  _not sure it needs remastering_
 * KoboldDispenser
 * ~~JumpPad~~
  
