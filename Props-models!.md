@@ -22,10 +22,10 @@ List so far:
 * ~~MilkingTable~~ CR
 * ~~OviSpot~~
 * ~~SimpleCabinet~~
-* SimpleSink
+* ~~SimpleSink~~
 * ~~WinePress~~ CR
 * ~~DragonMailBox~~ CR
-* SimpleOven
+* ~~SimpleOven~~
 * Fridge
 * BrainSwapper
 * InflateMachine  _not sure it needs remastering_
