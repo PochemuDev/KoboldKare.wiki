@@ -20,15 +20,15 @@ List so far:
 * ~~KitchenTableRound2~~ CR
 * ~~Mail~~ CR
 * ~~MilkingTable~~ CR
-* OviSpot
-* SimpleCabinet
+* ~~OviSpot~~
+* ~~SimpleCabinet~~
 * SimpleSink
 * ~~WinePress~~ CR
 * ~~DragonMailBox~~ CR
 * SimpleOven
 * Fridge
 * BrainSwapper
-* InflateMachine
+??* InflateMachine ?? _not sure it needs remastering_
 * KoboldDispenser
 * ~~JumpPad~~
  
