@@ -26,7 +26,7 @@ List so far:
 * ~~WinePress~~ CR
 * ~~DragonMailBox~~ CR
 * ~~SimpleOven~~
-* Fridge
+* ~~Fridge~~
 * BrainSwapper
 * InflateMachine  _not sure it needs remastering_
 * KoboldDispenser
