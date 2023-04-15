@@ -27,7 +27,7 @@ List so far:
 * ~~DragonMailBox~~ CR
 * ~~SimpleOven~~
 * ~~Fridge~~
-* BrainSwapper
+* ~~BrainSwapper~~
 * InflateMachine  _not sure it needs remastering_
 * KoboldDispenser
 * ~~JumpPad~~
